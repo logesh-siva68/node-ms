@@ -1,0 +1,40 @@
+Services
+========
+User
+    - Register User
+        - User
+            - Super User
+            - Customer
+            - Seller
+    - Login
+    - Logout 
+
+Products 
+    - Create Products buy seller and approve by Super User
+    - List approved Products
+    - Delete / Update Products
+
+
+Carts and Wishlists
+    - CURD Wishlists
+    - add to Cart / Wishlists
+    - remove from Cart / / Wishlists
+
+
+Orders
+    - Orders CURD
+
+Entities
+    - User
+        - Super User
+        - Customer
+        - Seller
+    - Products
+        - Brand
+        - Categories
+    - Orders
+        - Products id
+        - quantity
+        - ordered_date
+        - prize 
+    - Cart
